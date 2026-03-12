@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/my-pwa-tool/sw.js', { scope: '/my-pwa-tool/' })})}
